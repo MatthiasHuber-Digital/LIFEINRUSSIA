@@ -1,0 +1,10 @@
+[Unit]
+Description=Back up the Life in Russia database and media
+After=docker.service network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/life-in-russia
+EnvironmentFile=/etc/life-in-russia/backup.env
+ExecStart=/bin/sh /opt/life-in-russia/deploy/backup.sh

@@ -1,0 +1,7 @@
+Generated with the built-in image generation tool.
+Reference: assets/sky-no-dolls-or-buildings.png
+
+Use case: precise-object-edit.
+Edit target: the supplied website background image.
+Keep the image as close to the reference as possible. Completely remove ALL lettering and numbers: "HAPPY", "RUSSIA", "DAY", and "12th June". Completely remove ALL four radial firework/explosion/burst drawings (two blue at the top and two red at the sides) and both red five-point stars. Seamlessly inpaint the removed areas using the surrounding watercolor sky or textured white paper. The finished picture must contain ONLY the original blue/cyan watercolor sky across the upper portion, the large empty textured white central area, and the smooth original blue and red flag-colored waves along the bottom.
+Preserve the reference's exact landscape 3:2 composition, watercolor grain, colors, sky and cloud contours, wave contours and positions. No typography, numbers, stars, fireworks, explosions, symbols, people, buildings, dolls, logos, or new objects. Opaque background. High-resolution clean image.

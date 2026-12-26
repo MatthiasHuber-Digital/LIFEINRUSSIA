@@ -1,0 +1,27 @@
+{
+  "generator": "Built-in image_gen",
+  "fictional": true,
+  "displaySize": "200x200 CSS pixels, circular crop",
+  "images": [
+    {
+      "id": "public-chat",
+      "path": "assets/friendships/public-chat.png",
+      "prompt": "Use case: stylized-concept. Asset type: square generated navigation picture for Public chat on the Life in Russia website, displayed in a 200 by 200 pixel circular crop. Primary request: an unmistakable digital messaging scene, with a modern smartphone and large blue and white chat speech bubbles, including a bubble with three typing dots. Style: polished dimensional illustration with realistic materials, clean navy and bright blue accents, a light blue background, friendly accessible look. Composition: phone and overlapping rounded speech bubbles are large, centered, and fully inside the middle circular safe area; clearly recognizable when reduced to a small round thumbnail. This must read immediately as online chatting. No people, no text, no letters, no brand logos, no watermark, no border, no drawn circular frame. One finished square raster illustration."
+    },
+    {
+      "id": "dating",
+      "path": "assets/friendships/dating.png",
+      "prompt": "Use case: photorealistic-natural. Asset type: square photographic navigation image for the Life in Russia website, displayed as a 200 by 200 pixel circular crop. Primary request: A fictional adult couple in their early thirties, a woman and a man, smiling warmly at each other during a relaxed walk in a leafy city park; both faces clearly visible, natural candid connection. Style: refined natural editorial lifestyle photography, authentic texture, welcoming mood, soft flattering daylight or the specified warm evening light, subtle navy blue details. Composition: one clear scene, central subjects with faces and meaningful details fully inside the central circle, ample safe crop space near the square edges, easy to recognize at small size. Constraints: all people are entirely fictional and clearly adults; no text, lettering, logos, watermarks, symbols, collage, borders or drawn circle. Output one square photo."
+    },
+    {
+      "id": "private-parties",
+      "path": "assets/friendships/private-parties.png",
+      "prompt": "Use case: photorealistic-natural. Asset type: square photographic navigation image for Private parties on the Life in Russia website, displayed in a 200 by 200 pixel circular crop. Primary request: a lively private house party with a small group of six fictional adults aged around 28 to 40 dancing and celebrating together. Festive string lights, a few blue and silver balloons, subtle party confetti and colorful blue-purple lighting make it immediately recognizable as a party. Stylish comfortable evening clothes, fully clothed and nonsexual, joyful natural expressions, candid editorial party photography. Composition: energetic dancing guests dominate the center; keep the main faces and festive details inside the central circle so it reads clearly as a small round thumbnail. Warm highlights balance the blue lighting. No dining table, no seated dinner scene, no text, letters, logos, watermark, border or drawn circle. Output one square photo."
+    },
+    {
+      "id": "marriages",
+      "path": "assets/friendships/marriages.png",
+      "prompt": "Use case: photorealistic-natural. Asset type: square photographic navigation image for the Life in Russia website, displayed as a 200 by 200 pixel circular crop. Primary request: A fictional newly married adult couple in their thirties, a woman in a simple elegant white wedding dress and a man in a navy suit, holding hands with wedding rings visible, smiling together outside a city wedding venue. Style: refined natural editorial lifestyle photography, authentic texture, welcoming mood, soft flattering daylight or the specified warm evening light, subtle navy blue details. Composition: one clear scene, central subjects with faces and meaningful details fully inside the central circle, ample safe crop space near the square edges, easy to recognize at small size. Constraints: all people are entirely fictional and clearly adults; no text, lettering, logos, watermarks, symbols, collage, borders or drawn circle. Output one square photo."
+    }
+  ]
+}

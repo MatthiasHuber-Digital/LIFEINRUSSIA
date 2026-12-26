@@ -1,0 +1,117 @@
+.dating-widget {padding-top:8px;}
+.dating-access {max-width:700px;margin:12px auto 28px;padding:38px 44px;border:1px solid var(--line);border-radius:16px;background:#fff;box-shadow:0 6px 24px #102b6008;text-align:center;}
+.dating-access-icon {display:block;color:var(--accent);font-size:56px;line-height:1;margin:18px 0;}
+.dating-access h3 {font-size:clamp(25px,3vw,36px);line-height:1.2;color:var(--navy);margin:0 0 16px;letter-spacing:-.8px;}
+.dating-access>p {font-size:14px;line-height:1.8;color:var(--muted);margin:0 auto 24px;max-width:500px;}
+.dating-access-actions {display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-bottom:18px;}
+.dating-access>small {display:block;font-size:11px;line-height:1.8;color:var(--muted);}
+.dating-access .dating-status {margin:20px 0 0;}
+.dating-intro {display:flex;align-items:center;justify-content:space-between;gap:28px;margin:6px 0 22px;}
+.dating-eyebrow {display:block;color:var(--accent);font-size:10px;font-weight:700;letter-spacing:.12em;line-height:1.5;margin-bottom:12px;}
+.dating-intro h3 {font-size:clamp(24px,2.5vw,34px);line-height:1.15;letter-spacing:-1px;margin:0 0 12px;color:var(--navy);}
+.dating-intro p {max-width:550px;font-size:14px;line-height:1.7;margin:0;color:var(--muted);}
+.dating-member-actions {display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;flex-shrink:0;max-width:320px;}
+.dating-signed-in {width:100%;font-size:12px;line-height:1.5;color:var(--muted);text-align:right;}
+.dating-button,.dating-like {display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:11px 16px;border:1px solid var(--blue);border-radius:8px;background:var(--blue);color:#fff;font:inherit;font-size:12px;font-weight:650;line-height:1.3;cursor:pointer;}
+.dating-button:hover,.dating-like:hover {background:var(--navy);border-color:var(--navy);}
+.dating-button-secondary {background:#fff;border-color:var(--line);color:var(--blue);}
+.dating-button-secondary:hover {background:var(--tint);border-color:var(--blue);}
+.dating-button:disabled,.dating-like:disabled {opacity:.65;cursor:wait;}
+.dating-demo-note {font-size:12px;line-height:1.7;color:var(--muted);background:var(--soft);border:1px solid var(--line);border-radius:9px;padding:13px 16px;margin:0 0 24px;}
+.dating-status {padding:12px 16px;border-radius:8px;background:#edf7ef;color:#17562c;font-size:13px;line-height:1.6;margin:0 0 20px;}
+.dating-error,.dating-form-error {background:#fff0ee;color:#a72116;}
+.dating-error button {color:inherit;font:inherit;text-decoration:underline;cursor:pointer;}
+.dating-loading {font-size:13px;color:var(--muted);margin:18px 0;}
+.dating-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;}
+.dating-card {min-width:0;overflow:hidden;border:1px solid var(--line);border-radius:14px;background:#fff;display:flex;flex-direction:column;box-shadow:0 6px 24px #102b6008;}
+.dating-photo-button {position:relative;display:block;padding:0;border:0;background:var(--soft);width:100%;text-align:left;cursor:pointer;}
+.dating-avatar {position:relative;display:block;overflow:hidden;background:linear-gradient(145deg,#e7f0ff,#cfdded);color:var(--blue);}
+.dating-initials {position:absolute;inset:0;display:grid;place-items:center;font-size:clamp(30px,4vw,56px);font-weight:650;letter-spacing:-.06em;}
+.dating-avatar img {position:relative;display:block;width:100%;height:100%;object-fit:cover;object-position:center 35%;}
+.dating-card-avatar {width:100%;aspect-ratio:4/4.3;}
+.dating-demo-badge {position:absolute;left:12px;bottom:12px;right:12px;width:max-content;max-width:calc(100% - 24px);padding:6px 9px;border-radius:5px;background:#fffffff2;color:var(--blue);font-size:10px;font-weight:650;line-height:1.4;}
+.dating-card-body {display:flex;flex-direction:column;flex:1;padding:20px;}
+.dating-person-heading {margin-bottom:13px;}
+.dating-person-heading h3 {font-size:22px;line-height:1.2;letter-spacing:-.5px;margin:0 0 6px;color:var(--navy);}
+.dating-person-heading h3 button {font:inherit;padding:0;text-align:left;color:inherit;}
+.dating-person-heading h3 span {font-weight:450;}
+.dating-city {font-size:12px;color:var(--muted);}
+.dating-bio {font-size:13px;line-height:1.7;color:var(--ink);margin:0 0 18px;overflow-wrap:anywhere;}
+.dating-interests {display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:0 0 20px;}
+.dating-interests li {padding:5px 8px;border-radius:20px;background:var(--soft);color:var(--blue);font-size:10px;line-height:1.4;overflow-wrap:anywhere;}
+.dating-card-actions {display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;}
+.dating-like {background:#fff;color:var(--accent);border-color:#e4c9c6;font-size:11px;padding:10px 12px;}
+.dating-like span {font-size:20px;font-weight:400;line-height:1;}
+.dating-like:hover,.dating-like.is-liked {background:#fff0ee;color:var(--accent-dark);border-color:#d52b1e66;}
+.dating-more {margin:26px auto 0;display:flex;}
+.dating-reading-link {display:flex;align-items:center;gap:14px;width:max-content;max-width:100%;font-size:12px;line-height:1.6;color:var(--blue);margin-top:28px;}
+.dating-reading-link:hover {text-decoration:underline;}
+.dating-empty {padding:24px 0;font-size:14px;line-height:1.8;color:var(--muted);}
+.dating-panel {padding:36px 42px 40px;color:var(--ink);}
+.dating-panel h2 {font-size:clamp(26px,3vw,36px);line-height:1.15;margin:0 0 22px;color:var(--navy);}
+.dating-panel p {font-size:14px;line-height:1.7;}
+.dating-auth-tabs {display:flex;gap:8px;margin-bottom:22px;border-bottom:1px solid var(--line);padding-bottom:14px;}
+.dating-auth-tabs button {font:inherit;font-size:13px;padding:9px 14px;border:1px solid var(--line);border-radius:30px;color:var(--blue);background:#fff;}
+.dating-auth-tabs button[aria-pressed=true] {background:var(--blue);border-color:var(--blue);color:#fff;}
+.dating-form {display:flex;flex-direction:column;gap:16px;}
+.dating-fields {display:grid;grid-template-columns:1.4fr .6fr 1.4fr;gap:14px;}
+.dating-field {display:flex;flex-direction:column;gap:8px;min-width:0;font-size:12px;font-weight:650;line-height:1.4;}
+.dating-field input,.dating-field textarea {display:block;width:100%;min-width:0;border:1px solid var(--line);border-radius:7px;background:#fff;color:var(--ink);padding:12px;font:inherit;font-size:14px;font-weight:400;line-height:1.5;}
+.dating-field textarea {resize:vertical;}
+.dating-field input:focus,.dating-field textarea:focus {border-color:var(--blue);}
+.dating-panel .dating-help {margin:0;color:var(--muted);font-size:12px;line-height:1.7;}
+.dating-check {display:flex;align-items:flex-start;gap:10px;font-size:12px;line-height:1.6;font-weight:400;}
+.dating-check input {width:17px;height:17px;flex:0 0 17px;accent-color:var(--blue);margin:2px 0 0;}
+.dating-form .dating-button {align-self:flex-start;min-width:150px;}
+.dating-form-error {font-size:12px;line-height:1.6;margin:0;border-radius:7px;padding:10px 13px;}
+.dating-account-email {color:var(--muted);margin:-10px 0 24px;overflow-wrap:anywhere;}
+.dating-photo-editor {border:1px solid var(--line);border-radius:10px;padding:18px;margin:0 0 26px;}
+.dating-photo-editor h3 {font-size:17px;line-height:1.4;color:var(--navy);margin:0 0 16px;}
+.dating-photo-edit-layout {display:grid;grid-template-columns:120px minmax(0,1fr);gap:20px;}
+.dating-own-photo {width:120px;aspect-ratio:1;border-radius:8px;}
+.dating-own-photo .dating-initials {font-size:40px;}
+.dating-field input[type=file] {font-size:12px;padding:9px;}
+.dating-photo-editor .dating-text-button {align-self:flex-start;}
+.dating-account-footer {display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:24px;padding-top:20px;border-top:1px solid var(--line);}
+.dating-text-button {padding:4px 0;background:none;border:0;font:inherit;font-size:12px;color:var(--blue);cursor:pointer;}
+.dating-text-button:hover {text-decoration:underline;}
+.dating-delete {margin-top:24px;font-size:12px;color:var(--muted);border-top:1px solid var(--line);padding-top:20px;}
+.dating-delete summary {cursor:pointer;}
+.dating-delete p {font-size:12px;}
+.dating-delete-button {color:var(--accent);align-self:flex-start;}
+.dating-demo-inline {display:inline-block;margin-bottom:12px;padding:5px 8px;border-radius:5px;background:var(--soft);color:var(--blue);font-size:10px;line-height:1.5;}
+.dating-detail {display:grid;grid-template-columns:minmax(180px,.9fr) minmax(0,1.1fr);gap:28px;}
+.dating-detail-avatar {aspect-ratio:4/5;border-radius:10px;}
+.dating-detail-bio {white-space:pre-line;overflow-wrap:anywhere;}
+.dating-detail-city {color:var(--muted);}
+.dating-detail .dating-status {margin-top:18px;font-size:12px;}
+.dating-detail .dating-help {margin-top:18px;}
+.dating-match-list {display:flex;flex-direction:column;margin-bottom:20px;}
+.dating-match {display:flex;align-items:center;gap:14px;padding:16px 0;border-bottom:1px solid var(--line);width:100%;text-align:left;}
+.dating-match>.dating-avatar,.dating-chat-heading>.dating-avatar {width:58px;height:58px;border-radius:50%;flex-shrink:0;}
+.dating-match .dating-initials,.dating-chat-heading .dating-initials {font-size:22px;}
+.dating-match>span:nth-child(2) {display:flex;flex-direction:column;gap:5px;min-width:0;flex:1;}
+.dating-match strong {font-size:15px;color:var(--navy);}
+.dating-match span span,.dating-match small {font-size:11px;color:var(--muted);}
+.dating-match small {overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%;}
+.dating-chat-heading {display:flex;align-items:center;gap:16px;margin-bottom:22px;}
+.dating-chat-heading h2 {margin:0 0 4px;font-size:27px;}
+.dating-chat-heading .dating-eyebrow {margin-bottom:5px;font-size:9px;}
+.dating-chat-heading p {margin:0;color:var(--muted);font-size:12px;}
+.dating-messages {display:flex;flex-direction:column;gap:10px;min-height:160px;max-height:330px;overflow:auto;background:var(--soft);padding:16px;border-radius:10px;margin-bottom:22px;}
+.dating-message {align-self:flex-start;max-width:85%;border:1px solid var(--line);border-radius:10px 10px 10px 2px;background:#fff;padding:10px 13px;}
+.dating-message.is-mine {align-self:flex-end;background:var(--blue);border-color:var(--blue);border-radius:10px 10px 2px 10px;color:#fff;}
+.dating-message p {font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.6;margin:0 0 6px;}
+.dating-message time {display:block;font-size:9px;opacity:.7;}
+.dating-panel .dating-chat-empty {margin:0;color:var(--muted);font-size:12px;}
+.dating-message-form {gap:12px;}
+@media(max-width:1100px){.dating-grid {grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;}.dating-intro {align-items:flex-start;}.dating-member-actions {max-width:220px;}}
+@media(max-width:700px){
+ .dating-access {padding:26px 18px;}.dating-photo-edit-layout {grid-template-columns:1fr;gap:16px;}.dating-photo-editor {padding:14px;}.dating-own-photo {width:110px;}
+ .dating-intro {flex-direction:column;gap:18px;}.dating-member-actions {justify-content:flex-start;max-width:none;}.dating-signed-in {text-align:left;}
+ .dating-grid {grid-template-columns:1fr;gap:20px;}.dating-card-avatar {aspect-ratio:4/4.1;}.dating-card-body {padding:18px;}
+ .dating-demo-note {padding:12px;font-size:11px;}.dating-reading-link {font-size:11px;}
+ .dating-panel {padding:30px 20px;}.dating-fields {grid-template-columns:1fr;gap:16px;}.dating-detail {grid-template-columns:1fr;gap:22px;}
+ .dating-detail-avatar {max-height:320px;aspect-ratio:4/4.3;}.dating-panel h2 {font-size:27px;}
+ .dating-account-footer {align-items:flex-start;flex-wrap:wrap;}.dating-message {max-width:95%;}.dating-messages {padding:12px;}
+}

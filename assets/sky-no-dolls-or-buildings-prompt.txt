@@ -1,0 +1,8 @@
+Generated with the built-in image generation tool.
+Reference: sky.jpg
+
+Use case: precise-object-edit.
+Input image: the supplied sky.jpg is the edit target and exact visual reference.
+Create a version as similar as possible to this image. Preserve its landscape 3:2 composition, textured watercolor blue and cyan sky across the upper edge, white paper-like central area, small hand-drawn blue and red fireworks and red stars, and flowing blue and red Russian-flag waves along the bottom.
+Change ONLY these elements: completely remove both parts of the blue-outline matryoshka nesting doll on the left, and completely remove ALL architectural drawings, towers, spires, onion domes, and cathedral/Kremlin-like building outlines on BOTH the lower left and lower right. Seamlessly continue the white watercolor paper background or the underlying blue/red wave beneath each removed object. Do not add replacement objects.
+Keep the original centered text, wording, relative scale, type styles, colors, line breaks and placement: thin light-cyan "HAPPY", bold dark-blue "RUSSIA", bold dark-blue "DAY", small light-cyan "12th June". Keep the generous white space and preserve all remaining decorative elements and the original illustration aesthetic. No extra text or logos. Opaque background. Produce a clean high-resolution rendition with the same aspect ratio.

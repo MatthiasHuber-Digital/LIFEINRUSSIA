@@ -1,0 +1,47 @@
+{
+  "description": "Six generated fictional adult demo portraits; these do not represent real members.",
+  "portraits": [
+    {
+      "name": "anna",
+      "path": "assets/dating/anna.png",
+      "fictional": true,
+      "generator": "Built-in image_gen",
+      "prompt": "Use case: photorealistic-natural. Create a single photographic portrait for a fictional adult demo dating profile in a Russian cultural community website. Subject: fictional adult woman aged 31, shoulder-length chestnut brown hair, warm relaxed smile, cream knit sweater, subtle greenery and quiet city courtyard. This is an entirely invented person, not a real public figure, with natural facial features and ordinary everyday appearance. Vertical portrait composition from chest up, face centered with enough headroom, approachable candid editorial photography, realistic skin texture, gentle daylight, shallow depth of field, balanced restrained colors. Fully clothed and nonsexual. One person only. No words, letters, numbers, watermark, graphic frames or logos. No collage. Output one finished portrait photo."
+    },
+    {
+      "name": "mikhail",
+      "path": "assets/dating/mikhail.png",
+      "fictional": true,
+      "generator": "Built-in image_gen",
+      "prompt": "Use case: photorealistic-natural. Create a single photographic portrait for a fictional adult demo dating profile in a Russian cultural community website. Subject: fictional adult man aged 34, short dark blond hair and neat light stubble, friendly natural smile, navy overshirt over plain white T-shirt, quiet leafy city sidewalk. This is an entirely invented person, not a real public figure, with natural facial features and ordinary everyday appearance. Vertical portrait composition from chest up, face centered with enough headroom, approachable candid editorial photography, realistic skin texture, gentle daylight, shallow depth of field, balanced restrained colors. Fully clothed and nonsexual. One person only. No words, letters, numbers, watermark, graphic frames or logos. No collage. Output one finished portrait photo."
+    },
+    {
+      "name": "sofia",
+      "path": "assets/dating/sofia.png",
+      "fictional": true,
+      "generator": "Built-in image_gen",
+      "prompt": "Use case: photorealistic-natural. Create a single photographic portrait for a fictional adult demo dating profile in a Russian cultural community website. Subject: fictional adult woman aged 28, dark wavy shoulder-length hair, brown eyes, calm open smile, muted blue casual blouse, soft tree-lined street. This is an entirely invented person, not a real public figure, with natural facial features and ordinary everyday appearance. Vertical portrait composition from chest up, face centered with enough headroom, approachable candid editorial photography, realistic skin texture, gentle daylight, shallow depth of field, balanced restrained colors. Fully clothed and nonsexual. One person only. No words, letters, numbers, watermark, graphic frames or logos. No collage. Output one finished portrait photo."
+    },
+    {
+      "name": "alexei",
+      "path": "assets/dating/alexei.png",
+      "fictional": true,
+      "generator": "Built-in image_gen",
+      "prompt": "Use case: photorealistic-natural. Create a single photographic portrait for a fictional adult demo dating profile in a Russian cultural community website. Subject: fictional adult man aged 37, short brown hair, clean shaven, thoughtful kind smile, charcoal casual jacket, understated cafe exterior blurred behind him. This is an entirely invented person, not a real public figure, with natural facial features and ordinary everyday appearance. Vertical portrait composition from chest up, face centered with enough headroom, approachable candid editorial photography, realistic skin texture, gentle daylight, shallow depth of field, balanced restrained colors. Fully clothed and nonsexual. One person only. No words, letters, numbers, watermark, graphic frames or logos. No collage. Output one finished portrait photo."
+    },
+    {
+      "name": "daria",
+      "path": "assets/dating/daria.png",
+      "fictional": true,
+      "generator": "Built-in image_gen",
+      "prompt": "Use case: photorealistic-natural. Create a single photographic portrait for a fictional adult demo dating profile in a Russian cultural community website. Subject: fictional adult woman aged 29, short auburn bob, light freckles, cheerful natural smile, soft sage green cardigan, urban park in soft daylight. This is an entirely invented person, not a real public figure, with natural facial features and ordinary everyday appearance. Vertical portrait composition from chest up, face centered with enough headroom, approachable candid editorial photography, realistic skin texture, gentle daylight, shallow depth of field, balanced restrained colors. Fully clothed and nonsexual. One person only. No words, letters, numbers, watermark, graphic frames or logos. No collage. Output one finished portrait photo."
+    },
+    {
+      "name": "timur",
+      "path": "assets/dating/timur.png",
+      "fictional": true,
+      "generator": "Built-in image_gen",
+      "prompt": "Use case: photorealistic-natural. Create a single photographic portrait for a fictional adult demo dating profile in a Russian cultural community website. Subject: fictional adult man aged 32, short black hair, neatly trimmed beard, warm smile, beige linen overshirt, softly blurred park background. This is an entirely invented person, not a real public figure, with natural facial features and ordinary everyday appearance. Vertical portrait composition from chest up, face centered with enough headroom, approachable candid editorial photography, realistic skin texture, gentle daylight, shallow depth of field, balanced restrained colors. Fully clothed and nonsexual. One person only. No words, letters, numbers, watermark, graphic frames or logos. No collage. Output one finished portrait photo."
+    }
+  ]
+}

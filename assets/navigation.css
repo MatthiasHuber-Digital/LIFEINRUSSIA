@@ -1,0 +1,28 @@
+/* Keep every category visible instead of hiding the end of a scrolling row. */
+.header #main-nav {
+  height:auto;
+  min-height:40px;
+  display:flex;
+  flex-wrap:wrap;
+  align-content:flex-start;
+  justify-content:flex-start;
+  gap:5px 20px;
+  overflow:visible;
+  padding-bottom:12px;
+}
+.header #main-nav .nav-item {
+  max-width:100%;
+  min-width:0;
+  padding:6px 0;
+  font-size:12px;
+  line-height:1.45;
+  white-space:normal;
+  text-align:left;
+  overflow-wrap:anywhere;
+}
+#main-nav .nav-item.active:after {bottom:0;}
+.feature-stage {height:max(460px,calc(100dvh - var(--site-header-height,156px)));}
+@media(max-width:700px){
+  .header #main-nav {gap:3px 14px;padding-bottom:10px;}
+  .header #main-nav .nav-item {font-size:11px;padding:5px 0;}
+}

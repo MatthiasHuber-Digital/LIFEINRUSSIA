@@ -1,0 +1,22 @@
+{
+  "name": "learning-about-russia",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Life in Russia — a local cultural guide with a red, white and blue palette",
+  "scripts": {
+    "start": "node server.cjs",
+    "dev": "node server.cjs",
+    "site:start": "node scripts/start.cjs",
+    "site:stop": "node scripts/stop.cjs",
+    "check": "node --check assets/articles.js && node --check assets/articles-en.js && node --check assets/site-english.js && node --check assets/community-en.js && node --check assets/site-language.js && node --check app.js && node --check admin.js && node --check admin-language.js && node --check assets/top-ten.js && node --check admin-accounts.cjs && node --check server.cjs && node --check telegram.cjs && node --check articles.cjs && node --check category-taxonomy.cjs && node --check site-dictionaries.cjs && node --check carousel-config.cjs && node --check assets/carousel-model.js && node --check assets/article-gallery.js && node --check dating.cjs && node --check assets/dating.js && node --check assets/friendships.js && node --check catalog.cjs && node --check media.cjs && node --check videos.cjs && node --check postgres.cjs && node --check newsletter.cjs && node --check assets/newsletter.js && node --check production-analytics.cjs",
+    "test": "node --test tests/*.test.cjs"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "dependencies": {
+    "nodemailer": "^10.6.3",
+    "pg": "^8.23.1",
+    "sharp": "^0.35.5"
+  }
+}

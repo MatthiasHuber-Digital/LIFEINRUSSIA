@@ -1,0 +1,10 @@
+.git
+.data
+.site-backups
+.env
+.DS_Store
+node_modules
+work
+deploy
+tests
+*.log

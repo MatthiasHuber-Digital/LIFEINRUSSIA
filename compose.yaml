@@ -1,0 +1,98 @@
+services:
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: life_in_russia
+      POSTGRES_USER: life_in_russia
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+    volumes:
+      - type: bind
+        source: ${LAR_STORAGE_ROOT:?Set LAR_STORAGE_ROOT in .env}/postgres
+        target: /var/lib/postgresql/data
+        bind:
+          create_host_path: false
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U life_in_russia -d life_in_russia"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+    logging: &logs
+      options:
+        max-size: "20m"
+        max-file: "3"
+
+  app:
+    build: .
+    restart: unless-stopped
+    stop_grace_period: 30s
+    init: true
+    environment:
+      PUBLIC_ORIGIN: https://${SITE_DOMAIN:?Set SITE_DOMAIN in .env}
+      ADMIN_USERNAME: ${ADMIN_USERNAME:-admin@admin.ru}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:?Set ADMIN_PASSWORD in .env}
+      DATABASE_URL: postgresql://life_in_russia:${POSTGRES_PASSWORD}@db:5432/life_in_russia
+      LAR_BIND_ADDRESS: 0.0.0.0
+      LAR_DATA_DIRECTORY: /srv/state
+      LAR_MEDIA_DIRECTORY: /srv/media
+      LAR_TRUST_PROXY: "1"
+      LAR_PROXY_MEDIA: "1"
+      TELEGRAM_BOT_TOKEN: ${TELEGRAM_BOT_TOKEN:-}
+      TELEGRAM_CHANNEL: ${TELEGRAM_CHANNEL:-}
+      NEWSLETTER_SMTP_URL: ${NEWSLETTER_SMTP_URL:-}
+      NEWSLETTER_FROM: ${NEWSLETTER_FROM:-}
+      NEWSLETTER_OPERATOR: ${NEWSLETTER_OPERATOR:-}
+      NEWSLETTER_PRIVACY_CONTACT: ${NEWSLETTER_PRIVACY_CONTACT:-}
+      NEWSLETTER_POLICY_URL: ${NEWSLETTER_POLICY_URL:-}
+      NEWSLETTER_CONSENT_VERSION: ${NEWSLETTER_CONSENT_VERSION:-}
+      NEWSLETTER_TOKEN_SECRET: ${NEWSLETTER_TOKEN_SECRET:-}
+    volumes:
+      - type: bind
+        source: ${LAR_STORAGE_ROOT}/state
+        target: /srv/state
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ${LAR_STORAGE_ROOT}/media
+        target: /srv/media
+        bind:
+          create_host_path: false
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://localhost:5173/healthz').then(r=>process.exit(r.ok?0:1),()=>process.exit(1))"]
+      interval: 15s
+      timeout: 4s
+      retries: 5
+      start_period: 60s
+    logging: *logs
+
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    environment:
+      SITE_DOMAIN: ${SITE_DOMAIN}
+      SITE_ALIASES: ${SITE_ALIASES:-}
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - type: bind
+        source: ${LAR_STORAGE_ROOT}/media
+        target: /srv/media
+        read_only: true
+        bind:
+          create_host_path: false
+      - caddy-data:/data
+      - caddy-config:/config
+    depends_on:
+      app:
+        condition: service_healthy
+    logging: *logs
+
+volumes:
+  caddy-data:
+  caddy-config:

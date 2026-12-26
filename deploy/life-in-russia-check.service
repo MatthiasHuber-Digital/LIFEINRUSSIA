@@ -1,0 +1,8 @@
+[Unit]
+Description=Check Life in Russia media, app, and backups
+After=docker.service
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/life-in-russia
+ExecStart=/bin/sh /opt/life-in-russia/deploy/check.sh

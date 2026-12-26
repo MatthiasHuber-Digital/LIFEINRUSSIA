@@ -1,0 +1,7 @@
+:root {font:16px/1.5 system-ui,sans-serif;color:#142344;background:#f3f5f9;}
+body {margin:0;padding:24px;}
+main {max-width:480px;margin:12vh auto 0;padding:clamp(20px,5vw,36px);background:white;border:1px solid #dce4ef;border-radius:14px;}
+a {color:#0039a6;}
+h1 {font-size:clamp(24px,6vw,32px);line-height:1.2;}
+button {border:0;border-radius:6px;padding:10px 16px;background:#0039a6;color:white;font:inherit;cursor:pointer;}
+button:disabled {opacity:.6;cursor:wait;}

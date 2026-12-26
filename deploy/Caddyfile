@@ -1,0 +1,46 @@
+{$SITE_DOMAIN} {$SITE_ALIASES} {
+	@alias not host {$SITE_DOMAIN}
+	redir @alias https://{$SITE_DOMAIN}{uri} permanent
+
+	@compress not path /api/articles/stream /api/videos/*
+	encode @compress zstd gzip
+
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		X-Content-Type-Options nosniff
+	}
+
+	@stream path /api/articles/stream
+	handle @stream {
+		reverse_proxy app:5173 {
+			header_up X-LAR-Client-IP {http.request.remote.host}
+			flush_interval -1
+		}
+	}
+
+	@media {
+		method GET HEAD
+		path /media/*
+	}
+	handle @media {
+		reverse_proxy app:5173 {
+			header_up X-LAR-Client-IP {http.request.remote.host}
+			@published {
+				status 200
+				header X-LAR-Media-File *
+			}
+			handle_response @published {
+				root * /srv/media
+				rewrite {rp.header.X-Lar-Media-File}
+				header Cache-Control "private, no-store"
+				file_server
+			}
+		}
+	}
+
+	handle {
+		reverse_proxy app:5173 {
+			header_up X-LAR-Client-IP {http.request.remote.host}
+		}
+	}
+}

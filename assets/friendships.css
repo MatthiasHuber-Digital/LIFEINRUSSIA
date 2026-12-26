@@ -1,0 +1,62 @@
+.friendships-links {
+ display:grid;
+ grid-template-columns:repeat(5,200px);
+ justify-content:safe center;
+ align-items:start;
+ gap:clamp(24px,3vw,48px);
+ overflow-x:auto;
+ overscroll-behavior-x:contain;
+ scroll-snap-type:x proximity;
+ padding:24px 8px 28px;
+ margin:8px 0 18px;
+}
+.friendships-link {
+ display:flex;
+ flex-direction:column;
+ align-items:center;
+ width:200px;
+ color:var(--navy);
+ text-align:center;
+ text-decoration:none;
+ scroll-snap-align:start;
+ border-radius:12px;
+}
+.friendships-link img {
+ display:block;
+ width:200px;
+ height:200px;
+ flex:none;
+ border-radius:50%;
+ object-fit:cover;
+ background:var(--soft);
+ outline:1px solid var(--line);
+ outline-offset:4px;
+ transition:transform .2s ease,outline-color .2s ease;
+}
+.friendships-link-label {font-size:18px;font-weight:650;line-height:1.4;margin-top:22px;}
+.friendships-link-description {font-size:14px;line-height:1.45;margin-top:5px;}
+.friendships-link-status {font-size:14px;line-height:1.5;color:var(--muted);margin-top:5px;}
+.friendships-link:hover img {transform:translateY(-4px);outline-color:var(--blue);}
+.friendships-link:hover .friendships-link-label {color:var(--blue);}
+.friendships-link:focus-visible {outline:3px solid var(--blue);outline-offset:8px;}
+.culture-links {
+ grid-template-columns:repeat(5,minmax(0,1fr));
+ gap:clamp(14px,2vw,26px);
+ max-width:880px;
+ margin-inline:auto;
+ overflow:visible;
+}
+.culture-links .friendships-link {width:100%;min-width:0;}
+.culture-links .friendships-link img {width:min(100%,144px);height:auto;aspect-ratio:1;}
+.culture-links .friendships-link-label {
+ font-size:clamp(12px,1.5vw,16px);
+ margin-top:14px;
+ overflow-wrap:anywhere;
+}
+@media (max-width:560px) {
+ .culture-links {grid-template-columns:repeat(3,minmax(0,1fr));}
+}
+.friendships-back {display:inline-block;font-size:16px;line-height:1.5;color:var(--blue);margin:8px 0 20px;}
+.friendships-back:hover {text-decoration:underline;}
+.friendships-pending p {font-size:16px;line-height:1.7;color:var(--muted);}
+@media(prefers-reduced-motion:reduce){.friendships-link img {transition:none;}}

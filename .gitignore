@@ -1,0 +1,12 @@
+node_modules/
+.DS_Store
+*.log
+.data/
+.site-backups/
+.env
+deploy/backup.env
+
+ssh_config
+*.gpg
+*.pem
+*.key
